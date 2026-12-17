@@ -57,8 +57,26 @@ https://kanaldvod.duhnet.tv/hls/N/kS/haysiyet_bolum_7/haysiyet_bolum_7.smil/play
 https://kanaldvod.duhnet.tv/hls/e/6u/h6_blm/h6_blm.smil/playlist.m3u8
 #EXTINF:-1 group-title="Haysiyet" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6a918788d73360a42855218c.jpg",Haysiyet - Haysiyet 5. Bölüm
 https://kanaldvod.duhnet.tv/hls/H/kr/haysiyet_bolum5/haysiyet_bolum5.smil/playlist.m3u8
-#EXTINF:-1 group-title="Haysiyet" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6a918788d73360a42855218c.jpg",Haysiyet - Haysiyet 4. Bölüm
-https://kanaldvod.duhnet.tv/hls/m/Hv/hay4blm/hay4blm.smil/playlist.m3u8
+#EXTINF:-1 group-title="Karakuyu" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6adb58a9db6b70dfad8cb419.jpg",Karakuyu - Karakuyu’nun ilk sayfası İstanbul sokaklarında!
+https://kanaldvod.duhnet.tv/hls/a/A7/karakuyu_istanbul/karakuyu_istanbul.smil/playlist.m3u8
+#EXTINF:-1 group-title="Karakuyu" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6adb58a9db6b70dfad8cb419.jpg",Karakuyu - Karakuyu'dan derin bir hikaye geliyor!
+https://kanaldvod.duhnet.tv/hls/t/yF/karakuyu_12112026/karakuyu_12112026.smil/playlist.m3u8
+#EXTINF:-1 group-title="Karakuyu" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6adb58a9db6b70dfad8cb419.jpg",Karakuyu - "Karakuyu" kamera arkası görüntüleri!
+https://kanaldvod.duhnet.tv/hls/6/Yv/karakuyu_30102026_rev/karakuyu_30102026_rev.smil/playlist.m3u8
+#EXTINF:-1 group-title="Karakuyu" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6adb58a9db6b70dfad8cb419.jpg",Karakuyu - Yaşasın Cumhuriyet, sonsuza dek!
+https://kanaldvod.duhnet.tv/hls/m/cZ/yasasin_cumhuriyet_kk/yasasin_cumhuriyet_kk.smil/playlist.m3u8
+#EXTINF:-1 group-title="Karakuyu" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6adb58a9db6b70dfad8cb419.jpg",Karakuyu - Karakuyu afiş çekiminden kamera arkası geldi!
+https://kanaldvod.duhnet.tv/hls/p/8P/kk_afis_kamera/kk_afis_kamera.smil/playlist.m3u8
+#EXTINF:-1 group-title="Karakuyu" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6adb58a9db6b70dfad8cb419.jpg",Karakuyu - "Karakuyu" okuma provasından görüntüler!
+https://kanaldvod.duhnet.tv/hls/Y/qz/karakuyu_okuma_provasinda/karakuyu_okuma_provasinda.smil/playlist.m3u8
+#EXTINF:-1 group-title="Karakuyu" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6adb58a9db6b70dfad8cb419.jpg",Karakuyu - Karakuyu 1. Bölüm 4. Fragmanı
+https://kanaldvod.duhnet.tv/hls/t/SA/kk_fragman_4_bugun/kk_fragman_4_bugun.smil/playlist.m3u8
+#EXTINF:-1 group-title="Karakuyu" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6adb58a9db6b70dfad8cb419.jpg",Karakuyu - Karakuyu 1. Bölüm 3. Fragmanı
+https://kanaldvod.duhnet.tv/hls/L/P_/karakuyu_tnt3/karakuyu_tnt3.smil/playlist.m3u8
+#EXTINF:-1 group-title="Karakuyu" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6adb58a9db6b70dfad8cb419.jpg",Karakuyu - Karakuyu 1. Bölüm 2. Fragman
+https://kanaldvod.duhnet.tv/hls/N/vP/karakuyu_tnt2/karakuyu_tnt2.smil/playlist.m3u8
+#EXTINF:-1 group-title="Karakuyu" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6adb58a9db6b70dfad8cb419.jpg",Karakuyu - Karakuyu 1. Bölüm Fragmanı
+https://kanaldvod.duhnet.tv/hls/2/cB/karakuyu_tnt1/karakuyu_tnt1.smil/playlist.m3u8
 #EXTINF:-1 group-title="Susuz Yaz" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6b0843b70c2f9f7cb94c6a5d.jpg",Susuz Yaz - Susuz Yaz 3. Bölüm
 https://kanaldvod.duhnet.tv/hls/9/rN/sy_bolum_3/sy_bolum_3.smil/playlist.m3u8
 #EXTINF:-1 group-title="Susuz Yaz" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6b0843b70c2f9f7cb94c6a5d.jpg",Susuz Yaz - Susuz Yaz 2. Bölüm
@@ -165,6 +183,8 @@ https://kanaldvod.duhnet.tv/hls/N/Wx/bj_bolum30_rev/bj_bolum30_rev.smil/playlist
 https://kanaldvod.duhnet.tv/hls/Q/W9/bj_bolum29/bj_bolum29.smil/playlist.m3u8
 #EXTINF:-1 group-title="Beyaz'la Joker" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6a8da9f9b91dc8a83ebb616d.jpg",Beyaz'la Joker - Beyaz'la Joker 28. Bölüm
 https://kanaldvod.duhnet.tv/hls/a/hF/bj_bol28/bj_bol28.smil/playlist.m3u8
+#EXTINF:-1 group-title="Gelinim Mutfakta" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6a731ac1800655e3162c7b5d.jpg",Gelinim Mutfakta - Gelinim Mutfakta 1974. Bölüm / 17 Aralık 2026
+https://kanaldvod.duhnet.tv/hls/M/Wl/gm_1974/gm_1974.smil/playlist.m3u8
 #EXTINF:-1 group-title="Gelinim Mutfakta" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6a731ac1800655e3162c7b5d.jpg",Gelinim Mutfakta - Gelinim Mutfakta 1973. Bölüm / 16 Aralık 2026
 https://kanaldvod.duhnet.tv/hls/t/Y6/gm_1973/gm_1973.smil/playlist.m3u8
 #EXTINF:-1 group-title="Gelinim Mutfakta" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6a731ac1800655e3162c7b5d.jpg",Gelinim Mutfakta - Gelinim Mutfakta 1972. Bölüm / 15 Aralık 2026
@@ -183,8 +203,8 @@ https://kanaldvod.duhnet.tv/hls/g/8L/gm_1967blm/gm_1967blm.smil/playlist.m3u8
 https://kanaldvod.duhnet.tv/hls/a/RV/gm1966/gm1966.smil/playlist.m3u8
 #EXTINF:-1 group-title="Gelinim Mutfakta" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6a731ac1800655e3162c7b5d.jpg",Gelinim Mutfakta - Gelinim Mutfakta 1965. Bölüm / 4 Aralık 2026
 https://kanaldvod.duhnet.tv/hls/s/rS/gm_1965_bolum/gm_1965_bolum.smil/playlist.m3u8
-#EXTINF:-1 group-title="Gelinim Mutfakta" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6a731ac1800655e3162c7b5d.jpg",Gelinim Mutfakta - Gelinim Mutfakta 1964. Bölüm / 3 Aralık 2026
-https://kanaldvod.duhnet.tv/hls/3/Do/gm_1964/gm_1964.smil/playlist.m3u8
+#EXTINF:-1 group-title="Neler Oluyor Hayatta?" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/68c18fc88b0ee3a869cbf026.jpg",Neler Oluyor Hayatta? - Neler Oluyor Hayatta? / 17.12.2026
+https://kanaldvod.duhnet.tv/hls/A/pK/noh_1651blm/noh_1651blm.smil/playlist.m3u8
 #EXTINF:-1 group-title="Neler Oluyor Hayatta?" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/68c18fc88b0ee3a869cbf026.jpg",Neler Oluyor Hayatta? - Neler Oluyor Hayatta? / 16.12.2026
 https://kanaldvod.duhnet.tv/hls/Q/aO/noh_1650blm/noh_1650blm.smil/playlist.m3u8
 #EXTINF:-1 group-title="Neler Oluyor Hayatta?" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/68c18fc88b0ee3a869cbf026.jpg",Neler Oluyor Hayatta? - Neler Oluyor Hayatta? / 15.12.2026
@@ -203,8 +223,6 @@ https://kanaldvod.duhnet.tv/hls/c/0V/noh_1644/noh_1644.smil/playlist.m3u8
 https://kanaldvod.duhnet.tv/hls/D/xD/noh_1643/noh_1643.smil/playlist.m3u8
 #EXTINF:-1 group-title="Neler Oluyor Hayatta?" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/68c18fc88b0ee3a869cbf026.jpg",Neler Oluyor Hayatta? - Neler Oluyor Hayatta? / 04.12.2026
 https://kanaldvod.duhnet.tv/hls/g/MQ/noh_1642blm/noh_1642blm.smil/playlist.m3u8
-#EXTINF:-1 group-title="Neler Oluyor Hayatta?" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/68c18fc88b0ee3a869cbf026.jpg",Neler Oluyor Hayatta? - Neler Oluyor Hayatta? / 03.12.2026
-https://kanaldvod.duhnet.tv/hls/u/7i/noh_1641blm/noh_1641blm.smil/playlist.m3u8
 #EXTINF:-1 group-title="Arda'nın Mutfağı" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/61535cfe4453951504a95c64.jpg",Arda'nın Mutfağı - Arda'nın Mutfağı 301. Bölüm
 https://kanaldvod.duhnet.tv/hls/9/vw/arda_mur301blm/arda_mur301blm.smil/playlist.m3u8
 #EXTINF:-1 group-title="Arda'nın Mutfağı" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/61535cfe4453951504a95c64.jpg",Arda'nın Mutfağı - Arda'nın Mutfağı 300. Bölüm
@@ -245,8 +263,10 @@ https://kanaldvod.duhnet.tv/hls/p/6w/ardaomuz_265bol/ardaomuz_265bol.smil/playli
 https://kanaldvod.duhnet.tv/hls/e/AW/ardaioo_264blm/ardaioo_264blm.smil/playlist.m3u8
 #EXTINF:-1 group-title="Arda ile Omuz Omuza" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/61535c5f4453951504a95c4b.jpg",Arda ile Omuz Omuza - Arda ile Omuz Omuza 263. Bölüm - Gülenay Kalkan
 https://kanaldvod.duhnet.tv/hls/9/9a/arda_omuz263blm/arda_omuz263blm.smil/playlist.m3u8
-#EXTINF:-1 group-title="Kanal D Ana Haber" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6ae8258f8e6adc761812d08c.jpg",Kanal D Ana Haber - Kanal D Ana Haber - 15.12.2026
+#EXTINF:-1 group-title="Kanal D Ana Haber" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6ae8258f8e6adc761812d08c.jpg",Kanal D Ana Haber - Kanal D Ana Haber - 16.12.2026
 https://kanaldvod.duhnet.tv/hls/Z/Zf/anahaber_16122026/anahaber_16122026.smil/playlist.m3u8
+#EXTINF:-1 group-title="Kanal D Ana Haber" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6ae8258f8e6adc761812d08c.jpg",Kanal D Ana Haber - Kanal D Ana Haber - 15.12.2026
+https://kanaldvod.duhnet.tv/hls/T/hw/anahaber_15122026/anahaber_15122026.smil/playlist.m3u8
 #EXTINF:-1 group-title="Kanal D Ana Haber" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6ae8258f8e6adc761812d08c.jpg",Kanal D Ana Haber - Kanal D Ana Haber - 14.12.2026
 https://kanaldvod.duhnet.tv/hls/G/nx/anahaber_14122026/anahaber_14122026.smil/playlist.m3u8
 #EXTINF:-1 group-title="Kanal D Ana Haber" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6ae8258f8e6adc761812d08c.jpg",Kanal D Ana Haber - Kanal D Ana Haber - 11.12.2026
@@ -263,8 +283,6 @@ https://kanaldvod.duhnet.tv/hls/p/pV/anahaber_071226/anahaber_071226.smil/playli
 https://kanaldvod.duhnet.tv/hls/h/Jh/anahaber_04122026/anahaber_04122026.smil/playlist.m3u8
 #EXTINF:-1 group-title="Kanal D Ana Haber" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6ae8258f8e6adc761812d08c.jpg",Kanal D Ana Haber - Kanal D Ana Haber - 03.12.2026
 https://kanaldvod.duhnet.tv/hls/C/xs/anahaber_03122026/anahaber_03122026.smil/playlist.m3u8
-#EXTINF:-1 group-title="Kanal D Ana Haber" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6ae8258f8e6adc761812d08c.jpg",Kanal D Ana Haber - Kanal D Ana Haber - 02.12.2026
-https://kanaldvod.duhnet.tv/hls/7/ny/anahaber_02122026/anahaber_02122026.smil/playlist.m3u8
 #EXTINF:-1 group-title="Kanal D Haber Hafta Sonu" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6aedad02c25ae5c7a303ef95.jpg",Kanal D Haber Hafta Sonu - Kanal D Haber Hafta Sonu - 13.12.2026
 https://kanaldvod.duhnet.tv/hls/u/ID/anahaber_13122026/anahaber_13122026.smil/playlist.m3u8
 #EXTINF:-1 group-title="Kanal D Haber Hafta Sonu" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6aedad02c25ae5c7a303ef95.jpg",Kanal D Haber Hafta Sonu - Kanal D Haber Hafta Sonu - 12.12.2026
@@ -293,6 +311,8 @@ https://kanaldvod.duhnet.tv/hls/S/4W/mdcmt_bol464/mdcmt_bol464.smil/playlist.m3u
 https://kanaldvod.duhnet.tv/hls/T/S2/mg_463blm/mg_463blm.smil/playlist.m3u8
 #EXTINF:-1 group-title="Magazin D Cumartesi" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6aa3e00bdb6b70dfad8c821d.jpg",Magazin D Cumartesi - 21.11.2026 / Magazin D Cumartesi
 https://kanaldvod.duhnet.tv/hls/H/XN/magdc_462blm/magdc_462blm.smil/playlist.m3u8
+#EXTINF:-1 group-title="Magazin D Cumartesi" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6aa3e00bdb6b70dfad8c821d.jpg",Magazin D Cumartesi - 14.11.2026 / Magazin D Cumartesi
+https://kanaldvod.duhnet.tv/hls/B/PU/magazindc_461/magazindc_461.smil/playlist.m3u8
 #EXTINF:-1 group-title="Magazin D Cumartesi" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6aa3e00bdb6b70dfad8c821d.jpg",Magazin D Cumartesi - 07.11.2026 / Magazin D Cumartesi
 https://kanaldvod.duhnet.tv/hls/o/6h/magd_cmt460/magd_cmt460.smil/playlist.m3u8
 #EXTINF:-1 group-title="Magazin D Cumartesi" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6aa3e00bdb6b70dfad8c821d.jpg",Magazin D Cumartesi - 31.10.2026 / Magazin D Cumartesi
@@ -369,8 +389,6 @@ https://kanaldvod.duhnet.tv/hls/N/is/ks_26blm/ks_26blm.smil/playlist.m3u8
 https://kanaldvod.duhnet.tv/hls/C/78/ks_25_bolum/ks_25_bolum.smil/playlist.m3u8
 #EXTINF:-1 group-title="Kuralsız Sokaklar" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/685414d9b85953a3a6d9df91.jpg",Kuralsız Sokaklar - Kuralsız Sokaklar 24. Bölüm
 https://kanaldvod.duhnet.tv/hls/X/Tj/ks_24_bolumm/ks_24_bolumm.smil/playlist.m3u8
-#EXTINF:-1 group-title="Kuralsız Sokaklar" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/685414d9b85953a3a6d9df91.jpg",Kuralsız Sokaklar - Kuralsız Sokaklar 23. Bölüm
-https://kanaldvod.duhnet.tv/hls/A/fu/ks_23_bolum/ks_23_bolum.smil/playlist.m3u8
 #EXTINF:-1 group-title="Kuralsız Sokaklar" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/685414d9b85953a3a6d9df91.jpg",Kuralsız Sokaklar - Kuralsız Sokaklar 22. Bölüm
 https://kanaldvod.duhnet.tv/hls/G/T7/ks_22blm/ks_22blm.smil/playlist.m3u8
 #EXTINF:-1 group-title="Kuralsız Sokaklar" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/685414d9b85953a3a6d9df91.jpg",Kuralsız Sokaklar - Kuralsız Sokaklar 21. Bölüm
@@ -389,8 +407,6 @@ https://kanaldvod.duhnet.tv/hls/S/wq/turnike_24_bolumm/turnike_24_bolumm.smil/pl
 https://kanaldvod.duhnet.tv/hls/U/R2/turnike_23_bolum/turnike_23_bolum.smil/playlist.m3u8
 #EXTINF:-1 group-title="Turnike" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/68c914a11071aaa596823906.jpg",Turnike - Turnike 22. Bölüm / 4 Ağustos 2025
 https://kanaldvod.duhnet.tv/hls/k/71/turnike_22_bolum/turnike_22_bolum.smil/playlist.m3u8
-#EXTINF:-1 group-title="Turnike" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/68c914a11071aaa596823906.jpg",Turnike - Turnike 21. Bölüm / 28 Temmuz 2025
-https://kanaldvod.duhnet.tv/hls/d/RW/turnike_21_bolum/turnike_21_bolum.smil/playlist.m3u8
 #EXTINF:-1 group-title="Turnike" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/68c914a11071aaa596823906.jpg",Turnike - Turnike 20. Bölüm / 21 Temmuz 2025
 https://kanaldvod.duhnet.tv/hls/u/sy/turnike_20_bolum/turnike_20_bolum.smil/playlist.m3u8
 #EXTINF:-1 group-title="Turnike" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/68c914a11071aaa596823906.jpg",Turnike - Turnike 19. Bölüm / 14 Temmuz 2025
@@ -405,6 +421,8 @@ https://kanaldvod.duhnet.tv/hls/k/k8/turnike_16blm/turnike_16blm.smil/playlist.m
 https://kanaldvod.duhnet.tv/hls/V/7E/turnike15blm_rev/turnike15blm_rev.smil/playlist.m3u8
 #EXTINF:-1 group-title="Password" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/68c914bb1071aaa596823908.jpg",Password - Password 17. Bölüm - Cihangir Ceyhan
 https://kanaldvod.duhnet.tv/hls/V/E1/pass_17_bolm/pass_17_bolm.smil/playlist.m3u8
+#EXTINF:-1 group-title="Password" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/68c914bb1071aaa596823908.jpg",Password - Password 16. Bölüm - Sibel Taşçıoğlu
+https://kanaldvod.duhnet.tv/hls/U/EN/password_16blm/password_16blm.smil/playlist.m3u8
 #EXTINF:-1 group-title="Password" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/68c914bb1071aaa596823908.jpg",Password - Password 15. Bölüm - Uğur Aslan
 https://kanaldvod.duhnet.tv/hls/O/L7/password_15_bolumm/password_15_bolumm.smil/playlist.m3u8
 #EXTINF:-1 group-title="Password" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/68c914bb1071aaa596823908.jpg",Password - Password 14. Bölüm - Doğukan Güngör
@@ -777,6 +795,8 @@ https://kanaldvod.duhnet.tv/S12/HLS_VODY/365322_4e09/index.m3u8
 https://kanaldvod.duhnet.tv/S12/HLS_VOD/364950_4b21/index.m3u8
 #EXTINF:-1 group-title="Seversin" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/627cd36ae22601084cbce13d.jpg",Seversin - Seversin 14. Bölüm
 https://kanaldvod.duhnet.tv/S12/HLS_VODY/364155_44eb/index.m3u8
+#EXTINF:-1 group-title="Seversin" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/627cd36ae22601084cbce13d.jpg",Seversin - Seversin 13. Bölüm
+https://kanaldvod.duhnet.tv/S12/HLS_VODY/363592_4085/index.m3u8
 #EXTINF:-1 group-title="Seversin" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/627cd36ae22601084cbce13d.jpg",Seversin - Seversin 12. Bölüm
 https://kanaldvod.duhnet.tv/S12/HLS_VODY/362959_3b91/index.m3u8
 #EXTINF:-1 group-title="Seversin" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/627cd36ae22601084cbce13d.jpg",Seversin - Seversin 11. Bölüm
@@ -841,8 +861,6 @@ https://kanaldvod.duhnet.tv/hls/S/P6/eakin_116blm/eakin_116blm.smil/playlist.m3u
 https://kanaldvod.duhnet.tv/hls/F/1k/evrim_115blm/evrim_115blm.smil/playlist.m3u8
 #EXTINF:-1 group-title="Evrim Akın ile Ev Gezmesi" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/693a83c04514ff3cabc3c7fa.jpg",Evrim Akın ile Ev Gezmesi - Evrim Akın ile Ev Gezmesi 114. Bölüm - Halil Ergün
 https://kanaldvod.duhnet.tv/hls/7/39/evrim_114blm/evrim_114blm.smil/playlist.m3u8
-#EXTINF:-1 group-title="Evrim Akın ile Ev Gezmesi" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/693a83c04514ff3cabc3c7fa.jpg",Evrim Akın ile Ev Gezmesi - Evrim Akın ile Ev Gezmesi 113. Bölüm - Halil Ergün
-https://kanaldvod.duhnet.tv/hls/1/lm/evrimakin_113_bolum/evrimakin_113_bolum.smil/playlist.m3u8
 #EXTINF:-1 group-title="Ebru Ener İle Yeni Gibi" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/64ccd5c0ebc83016b07ebfbf.jpg",Ebru Ener İle Yeni Gibi - Ebru Ener İle Yeni Gibi 30.09.2023 - 9. Bölüm
 http://kanaldvod.duhnet.tv/hls/G/Rb/ebruener9_blm/ebruener9_blm.smil/playlist.m3u8
 #EXTINF:-1 group-title="Ebru Ener İle Yeni Gibi" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/64ccd5c0ebc83016b07ebfbf.jpg",Ebru Ener İle Yeni Gibi - Ebru Ener İle Yeni Gibi 23.09.2023 - 8. Bölüm
@@ -863,8 +881,6 @@ http://kanaldvod.duhnet.tv/hls/k/yn/ebru_ener_blm2/ebru_ener_blm2.smil/playlist.
 http://kanaldvod.duhnet.tv/hls/O/I2/ebru_1/ebru_1.smil/playlist.m3u8
 #EXTINF:-1 group-title="Yıldız De Bana" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6422e9723ab1663498c2a58c.jpg",Yıldız De Bana - Yıldız De Bana 4. Bölüm
 https://kanaldvod.duhnet.tv/S12/HLS_VOD/386787_4d39/index.m3u8
-#EXTINF:-1 group-title="Yıldız De Bana" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6422e9723ab1663498c2a58c.jpg",Yıldız De Bana - Yıldız De Bana 3. Bölüm - Bayram Özel
-https://kanaldvod.duhnet.tv/S12/HLS_VOD/386182_487d/index.m3u8
 #EXTINF:-1 group-title="Yıldız De Bana" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6422e9723ab1663498c2a58c.jpg",Yıldız De Bana - Yıldız De Bana 2. Bölüm
 https://kanaldvod.duhnet.tv/S12/HLS_VOD/385405_4267/index.m3u8
 #EXTINF:-1 group-title="Yıldız De Bana" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/6422e9723ab1663498c2a58c.jpg",Yıldız De Bana - Yıldız De Bana İlk Bölüm
@@ -999,5 +1015,3 @@ https://kanaldvod.duhnet.tv/hls/K/DR/magdyaz39_2026/magdyaz39_2026.smil/playlist
 https://kanaldvod.duhnet.tv/hls/t/aE/magdyaz38_2026/magdyaz38_2026.smil/playlist.m3u8
 #EXTINF:-1 group-title="Magazin D Yaz" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/668269d80e55a65e086897c1.jpg",Magazin D Yaz - Magazin D Yaz 347. Bölüm
 https://kanaldvod.duhnet.tv/hls/8/e4/magdyaz37_2026/magdyaz37_2026.smil/playlist.m3u8
-#EXTINF:-1 group-title="Magazin D Yaz" tvg-logo="https://image.kanald.com.tr/i/kanald/100/264x365/668269d80e55a65e086897c1.jpg",Magazin D Yaz - Magazin D Yaz 346. Bölüm
-https://kanaldvod.duhnet.tv/hls/W/zO/magdyaz_bol36_2026/magdyaz_bol36_2026.smil/playlist.m3u8
